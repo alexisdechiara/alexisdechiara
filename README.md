@@ -16,7 +16,7 @@ Je conçois et code des interfaces web avec Nuxt, Tailwind et Figma.
 
 | Projet | Description | Stack | Démo |
 | --- | --- | --- | --- |
-| **Monochord** | Tableau de bord de stats d'écoute basé sur ListenBrainz, fork d'Achordion | | |
+| [**monochord**](https://github.com/alexisdechiara/monochord) | Alternative moderne de front-end pour ListenBrainz, projet frère de Parachord | Next.js | |
 | [**btfar**](https://github.com/alexisdechiara/btfar) | App Android : diffusion FAR/NEAR selon le signal BLE d'un casque | Kotlin | |
 | [**retro-eq**](https://github.com/alexisdechiara/retro-eq) | Appli Windows de test A/B d'égaliseur à l'oreille, avec égaliseur intégré | Rust | |
 | [**zen-fluent**](https://github.com/alexisdechiara/zen-fluent) | Windows 11 pour Zen Browser : Mica, Acrylic et contrôles WinUI 3 | CSS | [Voir](https://zen-fluent.vercel.app) |
