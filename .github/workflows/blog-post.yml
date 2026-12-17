@@ -13,6 +13,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Diagnostic du flux RSS
+        run: |
+          R=$(curl -sS -m 20 -o /dev/null -w "http=%{http_code} ip=%{remote_ip}" https://geekly.blog/rss/ 2>&1 || true)
+          echo "::notice title=curl::$R"
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://geekly.blog/rss/"
