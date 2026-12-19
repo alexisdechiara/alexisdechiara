@@ -32,9 +32,9 @@ Je conçois et code des interfaces web avec Nuxt, Tailwind et Figma.
 ## ✍️ Derniers articles sur geekly.blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Maëlle : de The Voice à ses chansons les plus personnelles](https://geekly.blog/jour-14-maelle/)
+- [Ysé : amours, ruptures et reconstruction](https://geekly.blog/jour-13-yse/)
 - [Clou : amitié et blessures invisibles](https://geekly.blog/jour-12-clou/)
 - [Leïla Huissoud : l&#39;humour et les failles](https://geekly.blog/jour-11-leila/)
 - [Luns : l&#39;emprise et l&#39;anxiété racontées au piano](https://geekly.blog/jour-10-luns/)
-- [Mathilde : une chanteuse entre féminisme et sororité](https://geekly.blog/jour-9-mathilde/)
-- [Hélène Sio : des mélodies lumineuses pour dire ce qui pèse](https://geekly.blog/jour-8-helene-sio/)
 <!-- BLOG-POST-LIST:END -->
